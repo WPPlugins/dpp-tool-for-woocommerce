@@ -1,0 +1,6 @@
+.dpptool-passport{margin:1.5em 0;padding:1em;border:1px solid rgba(0,0,0,.12);border-radius:4px}
+.dpptool-passport__title{font-size:1.05em;margin:0 0 .6em}
+.dpptool-passport__body{display:flex;gap:1em;align-items:center;flex-wrap:wrap}
+.dpptool-passport__qr img{display:block;width:120px;height:120px;image-rendering:pixelated}
+.dpptool-passport__text{margin:0;flex:1 1 12em}
+.dpptool-passport__link{font-weight:600}

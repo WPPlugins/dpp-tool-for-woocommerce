@@ -1,0 +1,643 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr_FR\n"
+"Language-Team: fr_FR\n"
+"Last-Translator: DPP-Tool\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-20T13:20:31+00:00\n"
+"POT-Creation-Date: 2026-12-19T19:36:26+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Project-Id-Version: DPP-Tool for WooCommerce 0.1.1\n"
+"Report-Msgid-Bugs-To: https://dpp-tool.com/en/contact/\n"
+"X-Domain: dpp-tool-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: dpp-tool-for-woocommerce.php:3
+msgid "DPP-Tool for WooCommerce"
+msgstr "DPP-Tool for WooCommerce"
+
+#. Plugin URI of the plugin
+#: dpp-tool-for-woocommerce.php:4
+msgid "https://dpp-tool.com/en/api-docs/"
+msgstr "https://dpp-tool.com/fr/api-docs/"
+
+#. Description of the plugin
+#: dpp-tool-for-woocommerce.php:5
+msgid "Create and update digital product passports for your WooCommerce products through your DPP-Tool account, and show the passport link and QR code on the product page."
+msgstr "Créez et mettez à jour les passeports numériques de vos produits WooCommerce avec votre compte DPP-Tool, et affichez le lien et le QR code du passeport sur la page produit."
+
+#. Author of the plugin
+#: dpp-tool-for-woocommerce.php:10
+#: includes/class-settings.php:102
+msgid "DPP-Tool"
+msgstr "DPP-Tool"
+
+#. Author URI of the plugin
+#: dpp-tool-for-woocommerce.php:11
+msgid "https://dpp-tool.com/"
+msgstr "https://dpp-tool.com/fr/"
+
+#: includes/class-admin-products.php:69
+#: includes/class-frontend.php:196
+msgid "Digital product passport"
+msgstr "Passeport numérique du produit"
+
+#: includes/class-admin-products.php:86
+#: includes/class-admin-products.php:252
+msgid "Open the passport"
+msgstr "Ouvrir le passeport"
+
+#: includes/class-admin-products.php:99
+msgid "Sector"
+msgstr "Secteur"
+
+#: includes/class-admin-products.php:101
+msgid "Shop default"
+msgstr "Valeur par défaut de la boutique"
+
+#: includes/class-admin-products.php:109
+msgid "Update passport now"
+msgstr "Mettre à jour le passeport"
+
+#: includes/class-admin-products.php:109
+msgid "Create passport now"
+msgstr "Créer le passeport"
+
+#: includes/class-admin-products.php:111
+msgid "Save your changes first: the passport is built from the saved product."
+msgstr "Enregistrez d’abord vos modifications : le passeport est établi à partir du produit enregistré."
+
+#: includes/class-admin-products.php:115
+msgid "Connect your DPP-Tool account first."
+msgstr "Connectez d’abord votre compte DPP-Tool."
+
+#: includes/class-admin-products.php:149
+msgid "No passport"
+msgstr "Pas de passeport"
+
+#: includes/class-admin-products.php:150
+msgid "Queued"
+msgstr "En attente"
+
+#: includes/class-admin-products.php:151
+msgid "Retrying"
+msgstr "Nouvel essai prévu"
+
+#: includes/class-admin-products.php:152
+msgid "Up to date"
+msgstr "À jour"
+
+#: includes/class-admin-products.php:153
+msgid "Error"
+msgstr "Erreur"
+
+#. translators: %s: date and time.
+#: includes/class-admin-products.php:166
+#, php-format
+msgid "Last sent: %s"
+msgstr "Dernier envoi : %s"
+
+#: includes/class-admin-products.php:203
+msgid "You are not allowed to edit this product."
+msgstr "Vous n’avez pas le droit de modifier ce produit."
+
+#: includes/class-admin-products.php:218
+#: blocks/passport/index.js:20
+msgid "Passport"
+msgstr "Passeport"
+
+#: includes/class-admin-products.php:263
+msgid "Create or update digital passports"
+msgstr "Créer ou mettre à jour les passeports numériques"
+
+#. translators: %d: number of products.
+#: includes/class-admin-products.php:332
+#, php-format
+msgid "%d product queued for its digital passport."
+msgid_plural "%d products queued for their digital passports."
+msgstr[0] "%d produit mis en attente pour son passeport numérique."
+msgstr[1] "%d produits mis en attente pour leur passeport numérique."
+
+#: includes/class-admin-products.php:338
+msgid "The digital passport is up to date."
+msgstr "Le passeport numérique est à jour."
+
+#: includes/class-admin-products.php:339
+msgid "Nothing changed since the last update."
+msgstr "Rien n’a changé depuis la dernière mise à jour."
+
+#: includes/class-admin-products.php:340
+msgid "The hourly request limit of your DPP-Tool plan is reached; the passport will be sent automatically later."
+msgstr "La limite horaire de requêtes de votre forfait DPP-Tool est atteinte ; le passeport sera envoyé automatiquement plus tard."
+
+#: includes/class-admin-products.php:341
+msgid "DPP-Tool did not answer; the plugin will try again automatically."
+msgstr "DPP-Tool n’a pas répondu ; l’extension réessaiera automatiquement."
+
+#: includes/class-admin-products.php:342
+msgid "The passport could not be created or updated. See the \"Digital product passport\" box for the reason."
+msgstr "Le passeport n’a pas pu être créé ou mis à jour. La raison figure dans l’encadré « Passeport numérique du produit »."
+
+#: includes/class-admin-products.php:343
+msgid "This product type does not get a passport (variations are covered by their parent product)."
+msgstr "Ce type de produit n’a pas de passeport (les variations relèvent de leur produit parent)."
+
+#: includes/class-admin-products.php:351
+msgid "DPP-Tool refused the API key. Passports are not being updated."
+msgstr "DPP-Tool a refusé la clé d’API. Les passeports ne sont plus mis à jour."
+
+#: includes/class-admin-products.php:351
+msgid "Check the key"
+msgstr "Vérifier la clé"
+
+#: includes/class-api-client.php:150
+msgid "No API key is saved."
+msgstr "Aucune clé d’API n’est enregistrée."
+
+#. translators: %s: transport error, e.g. "cURL error 28: Operation timed out".
+#: includes/class-api-client.php:192
+#, php-format
+msgid "DPP-Tool could not be reached: %s"
+msgstr "Impossible de joindre DPP-Tool : %s"
+
+#: includes/class-api-client.php:216
+msgid "The hourly request limit of your DPP-Tool plan is reached. The plugin will try again automatically."
+msgstr "La limite horaire de requêtes de votre forfait DPP-Tool est atteinte. L’extension réessaiera automatiquement."
+
+#. translators: %d: HTTP status code.
+#: includes/class-api-client.php:228
+#, php-format
+msgid "DPP-Tool answered with a server error (HTTP %d). The plugin will try again automatically."
+msgstr "DPP-Tool a répondu par une erreur serveur (HTTP %d). L’extension réessaiera automatiquement."
+
+#: includes/class-api-client.php:241
+msgid "The API key was refused (missing, wrong or deleted). Enter a valid key in WooCommerce > DPP-Tool."
+msgstr "La clé d’API a été refusée (absente, erronée ou supprimée). Saisissez une clé valide dans WooCommerce > DPP-Tool."
+
+#. translators: %d: HTTP status code.
+#: includes/class-api-client.php:248
+#, php-format
+msgid "DPP-Tool refused the request (HTTP %d)."
+msgstr "DPP-Tool a refusé la requête (HTTP %d)."
+
+#: includes/class-api-client.php:286
+msgid "This API key is read-only. Create a key with \"Read and write\" access in DPP-Tool and enter it here."
+msgstr "Cette clé d’API est en lecture seule. Créez dans DPP-Tool une clé avec l’accès « Lecture et écriture » et saisissez-la ici."
+
+#: includes/class-api-client.php:288
+msgid "Your DPP-Tool user has a read-only role on this account, so it cannot create or change passports."
+msgstr "Votre utilisateur DPP-Tool a un rôle en lecture seule sur ce compte : il ne peut ni créer ni modifier de passeports."
+
+#: includes/class-api-client.php:290
+msgid "The product limit of your DPP-Tool plan is reached. Change plan or remove products in DPP-Tool, then send the product again."
+msgstr "La limite de produits de votre forfait DPP-Tool est atteinte. Changez de forfait ou supprimez des produits dans DPP-Tool, puis renvoyez le produit."
+
+#: includes/class-api-client.php:292
+msgid "Your DPP-Tool account is above the limits of its plan, so changes are paused. Deactivate products or change plan in DPP-Tool, then send the product again."
+msgstr "Votre compte DPP-Tool dépasse les limites de son forfait : les modifications sont suspendues. Désactivez des produits ou changez de forfait dans DPP-Tool, puis renvoyez le produit."
+
+#: includes/class-api-client.php:294
+msgid "Several DPP-Tool products have this SKU and batch number, so the plugin cannot tell which one to update. Remove the duplicates in DPP-Tool, then send the product again."
+msgstr "Plusieurs produits DPP-Tool ont cette référence (UGS) et ce numéro de lot : l’extension ne peut pas savoir lequel mettre à jour. Supprimez les doublons dans DPP-Tool, puis renvoyez le produit."
+
+#: includes/class-api-client.php:296
+msgid "DPP-Tool received two different requests under the same key. The plugin will use a new one on the next attempt."
+msgstr "DPP-Tool a reçu deux requêtes différentes sous la même clé. L’extension en utilisera une nouvelle à la prochaine tentative."
+
+#: includes/class-field-mapper.php:70
+#: includes/class-field-mapper.php:111
+msgid "Product name"
+msgstr "Nom du produit"
+
+#: includes/class-field-mapper.php:71
+msgid "Model / reference"
+msgstr "Modèle / référence"
+
+#: includes/class-field-mapper.php:72
+msgid "GTIN (EAN, UPC)"
+msgstr "GTIN (EAN, UPC)"
+
+#: includes/class-field-mapper.php:73
+#: includes/class-settings.php:248
+msgid "Manufacturer name"
+msgstr "Nom du fabricant"
+
+#: includes/class-field-mapper.php:74
+msgid "Manufacturer country"
+msgstr "Pays du fabricant"
+
+#: includes/class-field-mapper.php:75
+msgid "Country of origin"
+msgstr "Pays d’origine"
+
+#: includes/class-field-mapper.php:76
+msgid "Materials"
+msgstr "Matériaux"
+
+#: includes/class-field-mapper.php:77
+msgid "Certifications (comma-separated)"
+msgstr "Certifications (séparées par des virgules)"
+
+#: includes/class-field-mapper.php:78
+msgid "Recycled content (%)"
+msgstr "Contenu recyclé (%)"
+
+#: includes/class-field-mapper.php:79
+msgid "Recyclability (%)"
+msgstr "Recyclabilité (%)"
+
+#: includes/class-field-mapper.php:80
+msgid "Warranty (years)"
+msgstr "Garantie (années)"
+
+#: includes/class-field-mapper.php:81
+msgid "Expected lifetime"
+msgstr "Durée de vie prévue"
+
+#: includes/class-field-mapper.php:82
+msgid "Product image"
+msgstr "Image du produit"
+
+#: includes/class-field-mapper.php:83
+msgid "Description (text, 5000 characters at most)"
+msgstr "Description (texte, 5000 caractères au plus)"
+
+#: includes/class-field-mapper.php:84
+msgid "Net weight (a Weight source, or a \"0.85 kg\" value)"
+msgstr "Poids net (la source Poids, ou une valeur du type « 0.85 kg »)"
+
+#: includes/class-field-mapper.php:110
+msgid "(not sent)"
+msgstr "(non envoyé)"
+
+#: includes/class-field-mapper.php:112
+msgid "SKU"
+msgstr "UGS"
+
+#: includes/class-field-mapper.php:113
+msgid "GTIN, UPC, EAN or ISBN (WooCommerce field)"
+msgstr "GTIN, UPC, EAN ou ISBN (champ WooCommerce)"
+
+#: includes/class-field-mapper.php:114
+msgid "Brand (WooCommerce Brands)"
+msgstr "Marque (marques WooCommerce)"
+
+#: includes/class-field-mapper.php:115
+msgid "Description (text only)"
+msgstr "Description (texte seul)"
+
+#: includes/class-field-mapper.php:116
+msgid "Short description (text only)"
+msgstr "Description courte (texte seul)"
+
+#: includes/class-field-mapper.php:117
+msgid "Weight"
+msgstr "Poids"
+
+#: includes/class-field-mapper.php:118
+msgid "Dimensions"
+msgstr "Dimensions"
+
+#: includes/class-field-mapper.php:119
+msgid "Main product image"
+msgstr "Image principale du produit"
+
+#. translators: %s: attribute name, e.g. "Material".
+#: includes/class-field-mapper.php:125
+#, php-format
+msgid "Attribute: %s"
+msgstr "Attribut : %s"
+
+#. translators: %s: the weight as read from WooCommerce.
+#: includes/class-field-mapper.php:165
+#, php-format
+msgid "The weight \"%s\" is not a number with a unit (g, kg, lb, oz or t) and was not sent."
+msgstr "Le poids « %s » n’est pas un nombre suivi d’une unité (g, kg, lb, oz ou t) et n’a pas été envoyé."
+
+#. translators: %s: the GTIN as typed by the merchant.
+#: includes/class-field-mapper.php:192
+#, php-format
+msgid "The GTIN \"%s\" failed the GS1 check digit test and was not sent."
+msgstr "Le GTIN « %s » ne passe pas le contrôle de la clé GS1 et n’a pas été envoyé."
+
+#: includes/class-field-mapper.php:200
+msgid "The product image was not sent: DPP-Tool only accepts images at a public https:// address."
+msgstr "L’image du produit n’a pas été envoyée : DPP-Tool n’accepte que les images à une adresse https:// publique."
+
+#: includes/class-frontend.php:151
+msgid "Product passport"
+msgstr "Passeport du produit"
+
+#: includes/class-frontend.php:199
+msgid "QR code of the digital product passport"
+msgstr "QR code du passeport numérique du produit"
+
+#: includes/class-frontend.php:201
+msgid "Scan the QR code or follow the link to see the digital passport of this product."
+msgstr "Scannez le QR code ou suivez le lien pour consulter le passeport numérique de ce produit."
+
+#: includes/class-frontend.php:202
+msgid "View the passport"
+msgstr "Voir le passeport"
+
+#: includes/class-plugin.php:115
+msgid "DPP-Tool for WooCommerce needs WooCommerce to be installed and active."
+msgstr "DPP-Tool for WooCommerce nécessite que WooCommerce soit installé et activé."
+
+#: includes/class-settings.php:73
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/class-settings.php:101
+#: includes/class-settings.php:137
+msgid "DPP-Tool digital product passports"
+msgstr "Passeports numériques de produits DPP-Tool"
+
+#: includes/class-settings.php:126
+#: includes/class-settings.php:378
+#: includes/class-settings.php:461
+msgid "You are not allowed to manage these settings."
+msgstr "Vous n’avez pas le droit de gérer ces réglages."
+
+#: includes/class-settings.php:131
+msgid "Connection"
+msgstr "Connexion"
+
+#: includes/class-settings.php:132
+#: includes/class-settings.php:262
+msgid "Field mapping"
+msgstr "Correspondance des champs"
+
+#: includes/class-settings.php:133
+msgid "Product page"
+msgstr "Page produit"
+
+#: includes/class-settings.php:163
+msgid "Test the connection"
+msgstr "Tester la connexion"
+
+#: includes/class-settings.php:167
+msgid "This plugin sends the product data you choose to your DPP-Tool account, which publishes the passports. It does not check whether a passport meets any legal requirement: the content of each passport remains your responsibility."
+msgstr "Cette extension envoie les données produit que vous choisissez à votre compte DPP-Tool, qui publie les passeports. Elle ne vérifie pas si un passeport répond à une exigence légale : le contenu de chaque passeport reste sous votre responsabilité."
+
+#: includes/class-settings.php:183
+msgid "API key"
+msgstr "Clé d’API"
+
+#: includes/class-settings.php:186
+msgid "The key is set by the DPPTOOL_API_KEY constant in wp-config.php."
+msgstr "La clé est définie par la constante DPPTOOL_API_KEY dans wp-config.php."
+
+#: includes/class-settings.php:191
+msgid "Delete the saved key"
+msgstr "Supprimer la clé enregistrée"
+
+#: includes/class-settings.php:192
+msgid "A key is saved. It is never shown again; leave the field empty to keep it, or type a new one to replace it."
+msgstr "Une clé est enregistrée. Elle n’est plus jamais affichée ; laissez le champ vide pour la conserver, ou saisissez-en une nouvelle pour la remplacer."
+
+#. translators: %s: link to the DPP-Tool dashboard.
+#: includes/class-settings.php:198
+#, php-format
+msgid "Create a key with \"Read and write\" access in %s (Dashboard > Settings). API access needs a paid DPP-Tool plan (Micro or higher)."
+msgstr "Créez une clé avec l’accès « Lecture et écriture » dans %s (Tableau de bord > Paramètres). L’accès à l’API nécessite un forfait DPP-Tool payant (Micro ou supérieur)."
+
+#: includes/class-settings.php:207
+msgid "Automatic sync"
+msgstr "Synchronisation automatique"
+
+#: includes/class-settings.php:210
+msgid "Create or update the passport in the background each time a published product is saved"
+msgstr "Créer ou mettre à jour le passeport en arrière-plan à chaque enregistrement d’un produit publié"
+
+#: includes/class-settings.php:211
+msgid "Saving a product never waits for DPP-Tool. Each change seals a new passport version; unchanged products are not sent again."
+msgstr "L’enregistrement d’un produit n’attend jamais DPP-Tool. Chaque modification scelle une nouvelle version du passeport ; les produits inchangés ne sont pas renvoyés."
+
+#: includes/class-settings.php:215
+msgid "Requests per hour"
+msgstr "Requêtes par heure"
+
+#: includes/class-settings.php:218
+msgid "Background syncs are spaced to stay under this number. Keep it below the hourly limit of your DPP-Tool plan (120 on Micro and Starter)."
+msgstr "Les envois en arrière-plan sont espacés pour rester sous ce nombre. Gardez-le sous la limite horaire de votre forfait DPP-Tool (120 en Micro et Starter)."
+
+#: includes/class-settings.php:236
+msgid "Passport defaults"
+msgstr "Valeurs par défaut du passeport"
+
+#: includes/class-settings.php:239
+msgid "Default sector"
+msgstr "Secteur par défaut"
+
+#: includes/class-settings.php:245
+msgid "Each product can override it in its \"Digital product passport\" box."
+msgstr "Chaque produit peut le changer dans son encadré « Passeport numérique du produit »."
+
+#: includes/class-settings.php:250
+msgid "Required by DPP-Tool. Used when the mapped field below is empty. A brand is not always the legal manufacturer: check it."
+msgstr "Exigé par DPP-Tool. Utilisé quand le champ associé ci-dessous est vide. Une marque n’est pas toujours le fabricant au sens légal : vérifiez-le."
+
+#: includes/class-settings.php:253
+msgid "Product identity"
+msgstr "Identité du produit"
+
+#: includes/class-settings.php:255
+msgid "SKU (product id when there is no SKU)"
+msgstr "UGS (identifiant du produit en l’absence d’UGS)"
+
+#: includes/class-settings.php:256
+msgid "WooCommerce product id"
+msgstr "Identifiant du produit WooCommerce"
+
+#: includes/class-settings.php:257
+msgid "Sent as the DPP-Tool \"external_ref\", unique in your DPP-Tool account, so a product is never created twice."
+msgstr "Envoyé comme « external_ref » DPP-Tool, unique dans votre compte DPP-Tool : un produit n’est jamais créé deux fois."
+
+#: includes/class-settings.php:264
+msgid "DPP-Tool field"
+msgstr "Champ DPP-Tool"
+
+#: includes/class-settings.php:264
+#: includes/class-settings.php:278
+msgid "WooCommerce value"
+msgstr "Valeur WooCommerce"
+
+#: includes/class-settings.php:275
+msgid "DPP-Tool custom fields"
+msgstr "Champs personnalisés DPP-Tool"
+
+#: includes/class-settings.php:276
+msgid "Description and net weight are standard fields (see the table above, every plan with API access). Dimensions and any other value go to custom fields you created in DPP-Tool (Pro plan and above). Enter the field key exactly as shown in DPP-Tool."
+msgstr "La description et le poids net sont des champs standard (voir le tableau ci-dessus, tous les forfaits avec accès API). Les dimensions et toute autre valeur vont vers des champs personnalisés créés dans DPP-Tool (forfait Pro et supérieurs). Saisissez la clé du champ exactement comme dans DPP-Tool."
+
+#: includes/class-settings.php:278
+#: includes/class-settings.php:289
+msgid "Custom field key"
+msgstr "Clé du champ personnalisé"
+
+#: includes/class-settings.php:323
+msgid "In the product summary, after the excerpt"
+msgstr "Dans le résumé du produit, après l’extrait"
+
+#: includes/class-settings.php:324
+msgid "After the add to cart button"
+msgstr "Après le bouton d’ajout au panier"
+
+#: includes/class-settings.php:325
+msgid "After the product meta (SKU, categories)"
+msgstr "Après les métadonnées du produit (UGS, catégories)"
+
+#: includes/class-settings.php:326
+msgid "In a \"Product passport\" tab"
+msgstr "Dans un onglet « Passeport du produit »"
+
+#: includes/class-settings.php:327
+msgid "Nowhere automatically (block or shortcode only)"
+msgstr "Nulle part automatiquement (bloc ou code court seulement)"
+
+#: includes/class-settings.php:332
+msgid "Show on product pages"
+msgstr "Afficher sur les pages produit"
+
+#: includes/class-settings.php:334
+msgid "Show a \"Digital product passport\" box with the link and the QR code on products that have a passport"
+msgstr "Afficher un encadré « Passeport numérique du produit » avec le lien et le QR code sur les produits qui ont un passeport"
+
+#: includes/class-settings.php:335
+msgid "Off by default. The \"DPP-Tool passport\" block and the [dpptool_passport] shortcode work only when this is on."
+msgstr "Désactivé par défaut. Le bloc « Passeport DPP-Tool » et le code court [dpptool_passport] ne fonctionnent que si cette option est active."
+
+#: includes/class-settings.php:338
+msgid "Position"
+msgstr "Emplacement"
+
+#: includes/class-settings.php:344
+msgid "Works with classic themes and with the WooCommerce single product template of block themes. To place the \"DPP-Tool passport\" block yourself, choose \"Nowhere automatically\"."
+msgstr "Fonctionne avec les thèmes classiques et avec le modèle de produit unique de WooCommerce des thèmes à blocs. Pour placer vous-même le bloc « Passeport DPP-Tool », choisissez « Nulle part automatiquement »."
+
+#: includes/class-settings.php:347
+msgid "QR code"
+msgstr "QR code"
+
+#: includes/class-settings.php:349
+msgid "Show the QR code next to the link (served from your site, not loaded from DPP-Tool)"
+msgstr "Afficher le QR code à côté du lien (servi par votre site, pas chargé depuis DPP-Tool)"
+
+#: includes/class-settings.php:363
+msgid "Textiles and apparel"
+msgstr "Textile et habillement"
+
+#: includes/class-settings.php:364
+msgid "Electronics"
+msgstr "Électronique"
+
+#: includes/class-settings.php:365
+msgid "Furniture"
+msgstr "Meubles"
+
+#: includes/class-settings.php:366
+msgid "Construction products"
+msgstr "Produits de construction"
+
+#: includes/class-settings.php:367
+msgid "Other products"
+msgstr "Autres produits"
+
+#. translators: %s: DPP-Tool plan id, e.g. "pro".
+#: includes/class-settings.php:495
+#, php-format
+msgid "plan: %s"
+msgstr "forfait : %s"
+
+#. translators: 1: products used, 2: products allowed by the plan.
+#: includes/class-settings.php:502
+#, php-format
+msgid "products: %1$d of %2$d"
+msgstr "produits : %1$d sur %2$d"
+
+#. translators: %d: products used.
+#: includes/class-settings.php:505
+#, php-format
+msgid "products: %d (no limit)"
+msgstr "produits : %d (sans limite)"
+
+#. translators: %d: requests per hour allowed by the plan.
+#: includes/class-settings.php:510
+#, php-format
+msgid "%d requests per hour"
+msgstr "%d requêtes par heure"
+
+#: includes/class-settings.php:515
+msgid "DPP-Tool accepted the key, but your user has a read-only role on this account: the plugin cannot create or update passports. Use a key of a user who can edit."
+msgstr "DPP-Tool a accepté la clé, mais votre utilisateur a un rôle en lecture seule sur ce compte : l’extension ne peut ni créer ni mettre à jour de passeports. Utilisez la clé d’un utilisateur qui peut modifier."
+
+#: includes/class-settings.php:517
+msgid "DPP-Tool accepted the key, but it is read-only: the plugin cannot create or update passports with it. Create a key with \"Read and write\" access."
+msgstr "DPP-Tool a accepté la clé, mais elle est en lecture seule : l’extension ne peut ni créer ni mettre à jour de passeports avec elle. Créez une clé avec l’accès « Lecture et écriture »."
+
+#: includes/class-settings.php:519
+msgid "Connected: DPP-Tool accepted the key, with write access."
+msgstr "Connecté : DPP-Tool a accepté la clé, avec accès en écriture."
+
+#: includes/class-settings.php:538
+msgid "Settings saved."
+msgstr "Réglages enregistrés."
+
+#: includes/class-settings.php:544
+msgid "Connected: DPP-Tool accepted the key."
+msgstr "Connecté : DPP-Tool a accepté la clé."
+
+#. translators: %s: reason given by DPP-Tool, e.g. "API access requires a paid plan (Micro or higher)".
+#: includes/class-settings.php:553
+#, php-format
+msgid "DPP-Tool recognised the key but refused access: %s"
+msgstr "DPP-Tool a reconnu la clé mais refusé l’accès : %s"
+
+#: includes/class-sync.php:143
+msgid "Waiting for the hourly request limit of your DPP-Tool plan to reset."
+msgstr "En attente de la remise à zéro de la limite horaire de votre forfait DPP-Tool."
+
+#: includes/class-sync.php:402
+msgid "Five attempts failed; use the button in the \"Digital product passport\" box to try again."
+msgstr "Cinq tentatives ont échoué ; utilisez le bouton de l’encadré « Passeport numérique du produit » pour réessayer."
+
+#: blocks/passport/index.js:22
+msgid "Show the QR code"
+msgstr "Afficher le QR code"
+
+#: blocks/passport/index.js:29
+msgid "Product ID (empty: the current product)"
+msgstr "ID du produit (vide : le produit affiché)"
+
+#: blocks/passport/index.js:43
+msgid "Digital product passport: shown on products that have one, when display is turned on in WooCommerce > DPP-Tool."
+msgstr "Passeport numérique du produit : affiché sur les produits qui en ont un, lorsque l’affichage est activé dans WooCommerce > DPP-Tool."
+
+#: blocks/passport/block.json
+msgctxt "block title"
+msgid "DPP-Tool passport"
+msgstr "Passeport DPP-Tool"
+
+#: blocks/passport/block.json
+msgctxt "block description"
+msgid "Link and QR code of the product's digital passport, when it has one."
+msgstr "Lien et QR code du passeport numérique du produit, s’il en a un."
+
+#: blocks/passport/block.json
+msgctxt "block keyword"
+msgid "passport"
+msgstr "passeport"
+
+#: blocks/passport/block.json
+msgctxt "block keyword"
+msgid "DPP"
+msgstr "DPP"
+
+#: blocks/passport/block.json
+msgctxt "block keyword"
+msgid "QR"
+msgstr "QR"

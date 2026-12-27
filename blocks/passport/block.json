@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dpp-tool/passport",
+	"version": "0.1.3",
+	"title": "DPP-Tool passport",
+	"category": "woocommerce",
+	"icon": "id-alt",
+	"description": "Link and QR code of the product's digital passport, when it has one.",
+	"keywords": [ "passport", "DPP", "QR" ],
+	"textdomain": "dpp-tool-for-woocommerce",
+	"attributes": {
+		"productId": { "type": "number", "default": 0 },
+		"showQr": { "type": "boolean", "default": true }
+	},
+	"usesContext": [ "postId", "postType" ],
+	"supports": { "html": false, "align": false, "spacing": { "margin": true, "padding": true } },
+	"editorScript": "file:./index.js"
+}
